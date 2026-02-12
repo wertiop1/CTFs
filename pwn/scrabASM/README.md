@@ -1,6 +1,7 @@
 # Scrab ASM
 
 "Vulnerability": allows you to execute shellcode
+
 Solution:
 - srand(time(NULL))
 - seed would be the time at connection and account for mild offset
