@@ -2,3 +2,6 @@
 */cypat
 # Currently Running
 in-contest/*
+
+# mac
+.DS_Store
